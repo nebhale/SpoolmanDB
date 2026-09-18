@@ -1,0 +1,19 @@
+filaments/prusament.json
+  s_cd3b99e39562e1::t_010e8224adf6e5 1191-1221
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0e3bbb4d2515c42162bf31517cc84bc9f7a1ca74",
+  "prompts": {},
+  "sessions": {
+    "s_cd3b99e39562e1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0b138-ca4b-7b53-96e4-4fa2b24a7711",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Ben Hale <nebhale@nebhale.com>"
+    }
+  }
+}
